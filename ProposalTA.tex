@@ -164,10 +164,9 @@
 \begin{titlepage}
 \begin{center}
 
-    
     \vspace*{3cm}
     
-    {\Large\bfseries PERANCANGAN SISTEM INFORMASI AKADEMIK BERBASIS WEB}\\
+    {\Large\bfseries HKBP: Membangun Sistem Manajemen Data Keanggotaan Terpusat}\\
      \vspace{4cm}
 
     {\Large \textbf{Proposal Tugas Akhir}}\\
@@ -175,11 +174,10 @@
 
     \vspace{2cm}
     
-    
     {\large Oleh}\\[0.3cm]
     \textbf{
-    {\large John Doe}\\
-    {\large 18299000}
+    {\large Bastian Natanael Sibarani}\\
+    {\large 18222053}
     }\\
 
     \vspace{2cm}
@@ -189,8 +187,7 @@
     \includegraphics[width=0.2\textwidth]{ganesha.jpg}
     \end{figure}
     
-    
-     \vspace{1cm}
+    \vspace{1cm}
 
     \textbf{
     {\large PROGRAM STUDI SISTEM DAN TEKNOLOGI INFORMASI}\\
@@ -213,19 +210,17 @@
   \textbf{\large LEMBAR PENGESAHAN}\\[1cm]
   \vspace*{1.5cm}
     
-  {\large\bfseries PERANCANGAN SISTEM INFORMASI AKADEMIK BERBASIS WEB}\\
+  {\large\bfseries HKBP: Membangun Sistem Manajemen Data Keanggotaan Terpusat}\\
      \vspace{2cm}
 
   {\Large \textbf{Proposal Tugas Akhir}}\\
 
-
   \vspace{1.5cm}
-    
     
   {\large Oleh}\\[0.3cm]
     \textbf{
-    {\large John Doe}\\
-    {\large 18299000}
+    {\large Bastian Natanael Sibarani}\\
+    {\large 18222053}
   }\\
     
   \vspace{0.5cm}
@@ -338,29 +333,95 @@
 
 % --- Latar Belakang ---
 \section{Latar Belakang}
-Latar Belakang menjelaskan dasar pemikiran, motivasi, kebutuhan, alasan, atau urgensi pemilihan masalah tugas akhir. Subbab ini berisi penjelasan ringkas tentang kondisi atau situasi yang ada saat ini terkait dengan topik yang dibahas. Tujuan utamanya adalah untuk memberikan informasi secukupnya kepada pembaca agar memahami topik yang akan dibahas. Dalam subbab ini, jelaskan hal-hal berikut ini:
-\begin{enumerate}
-\item	Kondisi atau situasi topik yang dibahas beserta permasalahannya, misalnya tentang pengelolaan informasi di puskesmas daerah pedesaan dan masalah yang dihadapi.
-\item	Berbagai solusi yang telah diterapkan atau solusi yang tersedia dan memungkinkan untuk diterapkan untuk menyelesaikan masalah tersebut.
-\end{enumerate}
+Regenerasi merupakan hal yang sangat penting dalam keberlangsungan hidup sebuah organisasi. Sebagai seorang anggota dalam organisasi pemuda di lingkungan gereja HKBP, penulis sering menjumpai kekhawatiran dari para pengurus senior terkait dengan keberlanjutan dan regenerasi kepemimpinan kepengurusan organisasi di masa depan. Banyak di antara para senior yang segera akan meninggalkan organisasi karena akan lebih fokus untuk menggapai karir yang diinginkan ataupun membangun keluarga. Namun, kepengurusan di beberapa masa periode masih saja memanfaatkan anggota-anggota yang sama dan mayoritas juga masih dari senior-senior tersebut. Kondisi ini menimbulkan kekhawatiran bahwa organisasi pemuda dapat kehilangan kontinuitas, bahkan berhenti secara fungsional.
+
+Salah satu alasan mengapa keadaan ini dapat terjadi karena kurangnya sistem manajemen data keanggotaan yang memadai. Pendataan yang tidak rapi serta tidak terintegrasi dan berulang terus- menerus tiap periode kepemimpinan tanpa standar yang baik membuat data-data yang didapatkan tidak dapat digunakan secara efisien untuk keperluan organisasi dan tidak mengetahui permasalahan yang terjadi dalam organisasi tersebut secara langsung. Proses pendataan anggota saat ini masih dilakukan secara manual melalui berbagai media seperti Google Form, percakapan grup, dan dokumen pribadi. Data yang dikumpulkan juga hanya mencakup identitas dasar seperti nama, tanggal lahir, dan alamat, tanpa mencatat minat, aktivitas, maupun riwayat kontribusi anggota. Dampaknya adalah data tersebut tidak bisa diartikan sebagai informasi yang berarti bagi pengurus, tidak ada yang bisa menjadi sarana bagi pengurus untuk menilai tingkat keaktifan, potensi kepemimpinan, serta kecocokan anggota untuk mengisi peran tertentu dalam organisasi tersebut. Pelaksanaan kegiatan atau event menjadi sebuah permasalahan turunan yang sulit diatasi juga karena kekurangan sistem manajemen data keanggotaan yang terpusat dan berkelanjutan. Informasi berharga dari periode sebelumnya sering hilang, tidak terstruktur, atau tidak dapat digunakan kembali untuk mendukung perencanaan kegiatan dan proses regenerasi.
+
+Permasalahan ini sangat relevan di dalam konteks transformasi digital pada dunia zaman modern ini dimana Indonesia digadang-gadang akan mencapai USD 24,37 miliar pada tahun 2025 di sektor transformasi digital saja (Mordor Intelligence, 2024). Untuk mencapai ini, data dan platform yang terintegrasi menjadi sebuah kebutuhan yang sangat penting. Menurut laporan Coalesce (2025), disebutkan bahwa data quality adalah prioritas yang tidak dapat dinegosiasikan. Organisasi harus beralih ke sebuah unified data platform agar data yang digunakan tidak terfragmentasi, terstruktur, dan berkelanjutan untuk dapat membantu organisasi dalam menjaga kelangsungan operasional, meningkatkan koordinasi internal, ataupun sampai untuk memperbaiki proses regenerasi, organisasi non-profit yang memiliki data anggota yang tidak konsisten dan tidak diperbarui secara berkala berisiko kehilangan efektivitas, kepercayaan publik, dan peluan kolaborasi. Sementara itu, studi ACM (2025) berjudul Challenges and Experiences in Data Integration menyebutkan bahwa banyak organisasi menghadapi kendala dalam menyatukan data heterogen dari berbagai format dan periode kepemimpinan, yang berujung pada duplikasi data, kehilangan riwayat, dan kesulitan analisis. Artikel CDS Global (2024) tentang Reducing Data Fragmentation juga menegaskan bahwa fragmentasi data merupakan hambatan utama dalam membangun sistem informasi keanggotaan yang efisien dan dapat diandalkan.
+
+Berbagai solusi modern telah dikembangkan untuk mengatasi tantangan tersebut. Menurut Gartner (2024), lebih dari 62\% organisasi global kini mengimplementasikan solusi cloud-based member management system seperti Salesforce Nonprofit Cloud, Airtable, dan Supabase yang mampu mengintegrasikan data anggota lintas platform dengan fitur pembaruan otomatis dan analitik keaktifan. Studi Forbes Tech Council (2025) juga mencatat bahwa penggunaan data analytics dashboard berbasis Metabase atau Power BI memungkinkan organisasi kecil melakukan analisis partisipasi dan pola keaktifan anggota tanpa investasi besar. Selain itu, McKinsey Digital (2024) menyebut bahwa pendekatan low-code database platform menjadi strategi efisien bagi organisasi skala kecil dalam menerapkan sistem data terpusat tanpa memerlukan tim IT khusus. Solusi-solusi ini membuktikan bahwa penerapan sistem manajemen data anggota berbasis cloud bukan hanya feasible secara teknis, tetapi juga adaptif untuk konteks organisasi kecil seperti komunitas atau lembaga sosial.
+
+Organisasi perlu beralih dari sekedar data collection menjadi data management and utilization. Sistem manajemen data keanggotaan yang terintegrasi, terstandar, dan berorientasi regenerasi dapat membantu organisasi dalam mempertahankan keberlanjutan operasional, dan meningkatkan koordinasi internal.
+
+Penelitian yang dilakukan pada laporan ini akan berfokus pada skala gereja lokal, namun sistem yang dikembangkan dapat berpotensi untuk diadaptasi ke dalam organisasi berbasis keanggotaan yang lain seperti klub komunitas lembaga mahasiswa, atau organisasi sosial yang sedang mengalami permasalahan serupa. Pengembangan sistem yang terintegrasi, terstandar, dan berorientasi regenerasi menjadi langkah strategis agar organisasi manapun tidak tertinggal dalam hal pengurusan serta literasi data serta manajemen anggota yang lebih modern.
+
 
 % --- Rumusan Masalah ---
 \section{Rumusan Masalah}
-Rumusan Masalah berisi masalah utama yang dibahas dalam tugas akhir. Rumusan masalah yang baik memiliki struktur sebagai berikut:
+Pengelolaan data keanggotaan di lingkungan gereja HKBP masih menghadapi
+berbagai kendala yang menyebabkan proses administrasi dan regenerasi
+kepengurusan tidak berjalan optimal. Pergantian pengurus yang tidak diikuti
+dengan serah terima data, pendataan yang tersebar di berbagai media tanpa
+sistem terpusat, serta ketiadaan kebijakan yang mengatur pembaruan dan
+pemanfaatan data membuat informasi anggota sulit digunakan untuk
+pengambilan keputusan maupun penentuan kader penerus. Permasalahan ini
+menunjukkan perlunya sistem manajemen data yang mampu menjaga
+kesinambungan, akurasi, dan kegunaan data anggota lintas periode.
+Berdasarkan kondisi tersebut, rumusan masalah dalam penelitian ini adalah
+sebagai berikut:
 \begin{enumerate}
-\item	Pokok persoalan dari kondisi atau situasi yang ada saat ini. Dengan kata lain, jelaskan kelemahan atau kekurangan dari kondisi, situasi, atau solusi yang dijelaskan pada latar belakang. Ini merupakan pokok rumusan masalah.
-\item	Elaborasi lebih lanjut urgensi penyelesaian masalah tersebut (mengapa penting untuk diselesaikan dan akibat yang dapat terjadi jika tidak diselesaikan).
-\item	Usulan singkat terkait dengan solusi yang ditawarkan untuk menyelesaikan persoalan.
-Penting untuk diperhatikan bahwa persoalan yang dideskripsikan pada subbab ini akan dipertanggungjawabkan di bab Evaluasi (apakah terselesaikan atau tidak).
+    \item Bagaimana merancang sistem manajemen data keanggotaan yang
+    mampu mengintegrasikan proses pendataan dari berbagai periode
+    pengurus secara terpusat dan berkelanjutan?
+    \item Bagaimana memastikan struktur dan kualitas data agar lengkap,
+    konsisten, serta mendukung proses regenerasi dan pengambilan
+    keputusan organisasi?
+    \item Fitur dan mekanisme teknologi apa yang diperlukan untuk menjamin
+    validasi, keamanan, dan pembaruan data otomatis?
+    \item Kebijakan dan tata kelola seperti apa yang dapat diterapkan agar sistem
+    pendataan anggota dapat berjalan efisien, terstandar, dan
+    berkesinambungan?
 \end{enumerate}
 
 % --- Tujuan ---
 \section{Tujuan}
-Tuliskan tujuan utama dan/atau tujuan detail yang akan dicapai dalam pelaksanaan tugas akhir. Fokuskan pada hasil akhir yang ingin diperoleh setelah tugas akhir diselesaikan, terkait dengan penyelesaian persoalan pada rumusan masalah. Penting untuk diperhatikan bahwa tujuan yang dideskripsikan pada subbab ini akan dipertanggungjawabkan di akhir pelaksanaan tugas akhir apakah tercapai atau tidak. Tuliskan kriteria keberhasilan tugas akhir ini.
+Penelitian ini bertujuan untuk merancang dan mengembangkan sistem manajemen
+data keanggotaan terintegrasi yang dapat membantu organisasi dalam
+mengelola informasi anggota secara lebih efisien, akurat, dan berkelanjutan
+lintas periode kepengurusan. Penelitian ini diharapkan dapat memproduksi
+sebuah solusi terhadap permasalahan pendataan yang selama ini tersebar, tidak
+terstandar, dan sulit dimanfaatkan menjadi sebuah informasi yang berguna
+untuk proses regenerasi serta pengambilan keputusan organisasi.
+Secara khusus, tujuan penelitian ini adalah sebagai berikut:
+\begin{enumerate}
+    \item Merancang arsitektur sistem manajemen data keanggotaan yang mampu
+    mengintegrasikan proses pendataan lintas periode pengurus secara terpusat
+    dan berkelanjutan
+    \item Membangun struktur basis data yang terstandar dan memenuhi prinsip
+    normalisasi BCNF untuk memastikan data yang tersimpan bersifat
+    lengkap, konsisten, dan bebas duplikasi
+    \item Mengimplementasikan fitur teknologi utama seperti validasi otomatis,
+    pembaruan data berkala, serta keamanan akses untuk mendukung efisiensi
+    dan keandalan sistem
+    \item Menyusun rekomendasi kebijakan dan tata kelola data anggota agar sistem
+    yang dikembangkan dapat dioperasikan secara berkelanjutan, efisien, dan
+    menjadi bagian dari prosedur organisasi
+\end{enumerate}
 
 % --- Batasan Masalah ---
 \section{Batasan Masalah}
-Tuliskan batasan-batasan yang diambil dalam pelaksanaan tugas akhir. Batasan ini dapat dihindari (bersifat opsional, tidak perlu ada) jika topik atau judul tugas akhir dibuat cukup spesifik.
+Penelitian ini akan mengarah ke suatu arah yang spesifik sehingga dapat
+diselesaikan secara efektif dalam ruang lingkup waktu serta sumber daya yang
+tersedia. Berikut merupakan beberapa batasan masalah yang ditetapkan :
+\begin{enumerate}
+    \item Penelitian hanya berfokus pada perancangan dan pengembangan sistem
+    manajemen data keanggotaan di HKBP Kayu Putih sebagai studi kasus
+    tanpa mencakup seluruh cabang atau unit organisasi lainnya
+    \item Sistem yang dikembangkan difokuskan pada fungsi pendataan,
+    penyimpanan, pembaruan, dan penelusuran data anggota, tanpa
+    mencakup aspek keuangan, kegiatan ibadah, atau pelayanan liturgis
+    \item Analisis data hanya mencakup atribut dasar keanggotaan, keaktifan, serta
+    riwayat keterlibatan anggota, tidak mencakup perilaku spiritual, sosial,
+    atau ekonomi
+    \item Implementasi sistem dibatasi pada prototipe berbasis web atau platform
+    digital serupa, dengan fokus pada konsep basis data terpusat dan integrasi
+    data lintas periode, tanpa membatasi pada satu teknologi atau framework
+    tertentu
+    \item Evaluasi keberhasilan penelitian difokuskan pada keberfungsian sistem,
+    keakuratan dan konsistensi data, serta manfaatnya terhadap proses
+    regenerasi dan pengambilan keputusan pengurus, tanpa mengukur
+    dampak implementasi jangka panjang di tingkat organisasi pusat
+\end{enumerate}
 
 % --- Metodologi Pengerjaan TA ---
 \section{Metodologi}
