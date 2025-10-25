@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.4) (preloaded format=xelatex 2025.10.21)  22 OCT 2025 00:15
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.4) (preloaded format=xelatex 2025.10.21)  22 OCT 2025 00:48
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1080,14 +1080,13 @@ L3 programming layer <2025-09-02>
  ***********
 
 
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+Package rerunfilecheck Warning: File `ProposalTA.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
 
-Package rerunfilecheck Info: File `ProposalTA.out' has not changed.
-(rerunfilecheck)             Checksum: CC670E629AD39A83916D5522C3E5D4A9;4050.
-
-Package biblatex Warning: Please rerun LaTeX.
-(biblatex)                Page breaks have changed.
-
+Package rerunfilecheck Info: Checksums for `ProposalTA.out':
+(rerunfilecheck)             Before: 2AC55F4EDE96AC8DAE5203C9E9479A92;4079
+(rerunfilecheck)             After:  CC670E629AD39A83916D5522C3E5D4A9;4050.
 Package logreq Info: Writing requests to 'ProposalTA.run.xml'.
 \openout1 = `ProposalTA.run.xml'.
 
